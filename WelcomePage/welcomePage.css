@@ -1,0 +1,110 @@
+body{
+    margin: 0px;
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #F1F8E8;
+}
+
+a{
+    text-decoration: None;
+    color: black;
+}
+
+
+
+
+.main{
+    width: 80%;
+    height: 80%;
+    background-image: url(../Assets/WelcomePage/WelcComeBG2.jpg);
+    background-size: 100% 100%;
+    box-shadow: 0px 0px 20px black;
+    border-radius: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-repeat: no-repeat;
+    animation: openingPoPUp 1s ease-in-out forwards;
+    
+}
+
+@keyframes openingPoPUp{
+    0% {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    50% {
+      transform: scale(1.05); /* Slightly overshoot for a bouncy effect */
+    }
+    100% {
+      opacity: 1;
+      transform: scale(1);
+    }
+}
+
+
+
+.wlcm{
+    text-align: center;
+    padding-left: 27vw;
+}
+.wlcm>p{
+    font-size: 2.5dvw;
+    font-family: "Pacifico";
+    text-align: center;
+}
+
+.enter{
+    font-size: 2.7vw;
+    font-family: monospace;
+    margin: 0px;
+    margin-left: 27vw;
+    padding: 1dvh 5dvw;
+    background-color: #D8EFD3;
+    border-radius: 80px;
+    animation: floatUP 2s ease-in-out forwards;
+    animation-iteration-count: infinite;
+    border: thick double #55AD9B;
+}
+
+.enter:hover {
+    background-color: #c4eac1;
+    cursor: pointer;
+    transform: scale(1.05);
+}
+
+@keyframes floatUP{
+    0%{
+        transform: scale(0.8, 0.8);
+    }
+    50%{
+        transform: scale(1, 1);
+        box-shadow: -2px 2px 5px black;
+    }
+    100%{
+        transform: scale(0.8, 0.8);
+    }
+}
+
+
+
+@media screen and (max-width: 768px) {
+    .main{
+        background-image: url(../Assets/WelcomePage/respBG.jpg);
+    }
+    .wlcm{
+        padding: 0px;
+        p{
+            font-size: 3.8dvw;
+            font-family: "Pacifico";
+            text-align: center;
+        }
+    }
+    .enter{
+        margin: 0px;
+    }
+}

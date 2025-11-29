@@ -1,0 +1,251 @@
+body{
+    margin: 0px;
+    width: 99dvw;
+    min-height: 100dvh;
+    background-color: #1a2a4f;
+    overflow-y: scroll;
+    display: flex;
+    justify-content: center;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+
+p{
+    margin: 0px;
+    font-family: DM Sans;
+    font-weight: 550;
+    padding-left: 20px;
+    /* padding-right: 20px; */
+}
+
+.main{
+    width: 70%;
+    /* height: 320%; */
+    display: flex;
+    flex-direction: column;
+    margin-top: 10px;
+    border-radius: 20px;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 0px 0px 10px black;
+    padding: 20px 30px;
+    background-image: url(../Assets/logo.png);
+    background-repeat: no-repeat;
+    background-position: 5vw 150vh;
+    opacity: 1;
+}
+
+
+#logo{
+    font-size: 1.3vw;
+}
+#logoID1{
+    color: black;
+}
+#logoID2{
+    color: coral;
+}
+
+.navBar{
+    display: flex;
+    flex-direction: row;
+    height: 1.9%;
+    align-items: center;
+    /* overflow-y: hidden; */
+}
+
+#navOptions{
+    display: flex;
+    flex-direction: row;
+    width: 60%;
+    align-items: center;
+    justify-content: center;
+}
+#navs{
+    padding-left: 20px;
+    padding-right: 20px;
+    color: black;
+    scale: 1;
+    transition: scale 0.14s ease-in-out;
+}
+#navs:hover{
+    scale: 1.5;
+}
+#navs>a:hover{
+    color: coral;
+}
+
+#logIn{
+    overflow: hidden;
+    font-size: 19px;
+    
+}
+#logIn:hover{
+    overflow: visible;
+}
+
+input[type="search"]{
+    border-radius: 20px;
+    background-color: rgba(211, 211, 211, 0.289);
+    border: none;
+    width: 25%;
+    padding: 10px;
+}
+
+.banner{
+    width: 93%;
+    height: 500px;
+    opacity: 1;
+    background: url(../Assets/HomePage/banner.png);
+    background-size: cover;
+    background-position: center;
+    margin: 0 auto;
+    border-radius: 20px;
+}
+
+#mood{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: linear-gradient(rgba(255, 255, 255, 0.581));
+    backdrop-filter: blur(2px);
+}
+
+.mood-choices{
+    display: flex;
+    flex-direction: row;
+    padding: 20px;
+    padding-top: 0px;
+}
+
+.mood-choices>p{
+    padding: 10px 20px 10px 20px;
+    margin: 10px 15px 10px 15px;
+    background-color: #d7e9f77e;
+    box-shadow: 0px 0px 5px #d7e9f75e;
+    border-radius: 30px;
+    transition: background-color 0.12s ease-in;
+}
+
+.mood-choices>p:hover{
+    background-color: black;
+    a{
+        color: white;
+    }
+}
+.m-choices-links:hover{
+    color: white;
+}
+
+#dishes{
+    display: grid;
+    height: 100%;
+    width: 100%;
+    grid-gap: 1%;
+    /* background-color: #1a2a4f; */
+    background: linear-gradient(rgba(255, 255, 255, 0.581));
+    /* backdrop-filter: blur(2px); */
+    grid-template-areas: 
+        "temp1 temp2 temp3"
+        "temp4 temp5 temp6"
+        "temp7 temp8 temp9";
+    grid-template-columns: 32% 33% 33%;
+    grid-template-rows: 32% 33% 33%;
+}
+.sections{
+    display: flex;
+    flex-direction: column;
+    border-radius: 30px;
+    background-color: #d7e9f78f;
+    backdrop-filter: blur(2px);
+    box-shadow: 0px 0px 4px #d7e9f7c5;
+    padding: 10px;
+    align-items: center;
+    transition: background-color 0.25s ease-in-out, color 0.25s ease-in-out;
+}
+
+.sections:hover{
+    background-color: black;
+    color: coral;
+}
+.sections:hover>.seeRecipe{
+    background-color: rgba(255, 255, 255, 0.796);
+    color: rgba(0, 0, 0, 0.795);
+    transition: background-color 0.25s ease-in-out, color 0.25s ease-in-out;
+}
+.sections:hover>.seeRecipe:hover{
+    background-color: white;
+    color: black;
+}
+
+.headingName{
+    font-family: DM Sans;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+.secImage{
+    width: 95%;
+    border-radius: 30px;
+    height: 70%;
+}
+.seeRecipe{
+    display: flex;
+    width: 90%;
+    /* height: 5%; */
+    margin-top: 15px;
+    color: rgba(255, 255, 255, 0.678);
+    font-size: smaller;
+    padding: 10px;
+    border-radius: 30px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgba(0, 0, 0, 0.925);
+    transition: color 0.2s ease-in-out;
+}
+.seeRecipe>p{
+    margin: 0px;
+    font-size: medium;
+}
+.seeRecipe>i{
+    scale: 1;
+    font-size: 24px;
+    transition: scale 0.14s ease-in-out;
+}
+.seeRecipe>i:hover{
+    scale: 1.4;
+}
+
+.seeRecipe:hover{
+    color: white;
+    background-color: black;
+}
+
+#temp1{
+    grid-area: temp1;
+}
+#temp2{
+    grid-area: temp2;
+}
+#temp3{
+    grid-area: temp3;
+}
+#temp4{
+    grid-area: temp4;
+}
+#temp5{
+    grid-area: temp5;
+}
+#temp6{
+    grid-area: temp6;
+}
+#temp7{
+    grid-area: temp7;
+}
+#temp8{
+    grid-area: temp8;
+}
+#temp9{
+    grid-area: temp9;
+}
